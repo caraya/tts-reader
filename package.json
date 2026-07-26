@@ -1,0 +1,55 @@
+{
+  "name": "text-to-speech-reader",
+  "author": "",
+  "license": "MIT",
+  "version": "1.0.0",
+  "description": "An encapsulated Web Component () for AI-powered text-to-speech page narration with paragraph highlighting.",
+  "main": "src/index.js",
+  "module": "src/index.js",
+  "types": "src/index.d.ts",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "lint": "eslint src/",
+    "format": "prettier --write \"src/**/*.{js,ts}\"",
+    "typecheck": "tsc --noEmit",
+    "test": "cross-env NODE_OPTIONS=--experimental-vm-modules jest"
+  },
+  "keywords": [
+    "web-component",
+    "custom-element",
+    "text-to-speech",
+    "tts",
+    "transformers.js",
+    "speech-synthesis",
+    "accessibility",
+    "article-reader",
+    "ai-voice"
+  ],
+  "dependencies": {
+    "@huggingface/transformers": "^4.2.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/jest": "^30.0.0",
+    "cross-env": "^10.1.0",
+    "eslint": "^10.8.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.6",
+    "globals": "^17.7.0",
+    "jest": "^30.4.2",
+    "jest-environment-jsdom": "^30.4.1",
+    "prettier": "^3.9.6",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.65.0"
+  }
+}
